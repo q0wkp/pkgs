@@ -2,7 +2,7 @@ pkgname="zmx-git"
 gives="zmx"
 # Pacstall adds ~git<commit> to it. With +git it stays above the release this file came with, so
 # that dpkg takes this package for newer than the released one it replaces.
-pkgver="0.8.2.mod.1.1+git"
+pkgver="1.0.3.mod.1.1+git"
 pkgdesc="Session persistence for terminal processes (fork with --min-window and session info) (built from Git)"
 url="https://github.com/lutianyu2001/zmx"
 arch=('amd64' 'arm64')
