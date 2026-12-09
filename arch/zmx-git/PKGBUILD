@@ -1,6 +1,6 @@
 pkgname=zmx-git
 # pkgver() sets it at each build; as written it only names the release this file came with.
-pkgver=1.0.3.mod.1.1.r0.g0000000
+pkgver=1.0.3.mod.1.2.r0.g0000000
 pkgrel=1
 pkgdesc="Session persistence for terminal processes (fork with --min-window and session info) (built from Git)"
 arch=('x86_64')
